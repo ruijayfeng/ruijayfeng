@@ -17,7 +17,10 @@ Currently building <a href="https://github.com/ziweiknows/ziwei-chart"><b>ZiWei<
 ### 🔨 Recently updated
 
 <!-- activity starts -->
-- [folded-dungeon](https://github.com/ruijayfeng/folded-dungeon) - ★0 · 33 commits/14d · 《折叠地牢》Folded Dungeon — 2D 回合制战术 · 空间构筑 · Roguelike 原型（Godot 4.7 /…
+- [sn-04-threat-intelligence](https://github.com/ruijayfeng/sn-04-threat-intelligence) - ★0 · 3 commits/14d · 威胁情报证据溯源、跨源关联与分组评估
+- [sn-03-incident-response](https://github.com/ruijayfeng/sn-03-incident-response) - ★0 · 2 commits/14d · 离线告警研判、证据归属和处置建议演练
+- [sn-02-edr-forensics](https://github.com/ruijayfeng/sn-02-edr-forensics) - ★0 · 2 commits/14d · 离线 EDR 证据核验、进程树比对和候选去重
+- [sn-01-mail-security](https://github.com/ruijayfeng/sn-01-mail-security) - ★0 · 2 commits/14d · 离线邮件安全识别、阈值校准和评估
 <!-- activity ends -->
 
 More from <a href="https://github.com/ziweiknows">@ziweiknows</a>
